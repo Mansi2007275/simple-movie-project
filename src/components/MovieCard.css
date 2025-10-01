@@ -1,0 +1,96 @@
+/* .movie-card {
+  background: #1f2330;
+  border-radius: 10px;
+  padding: 15px;
+  margin: 10px;
+  width: 200px;
+  height: 300px;
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.movie-card:hover {
+  transform: scale(1.05);
+}
+
+.movie-title {
+  font-size: 1rem;
+  margin-bottom: 8px;
+}
+
+.movie-details {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  color: #ccc;
+} */
+
+.movie-card {
+  width: 220px;
+  background-color: #1f2330;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.movie-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4);
+}
+
+/* Movie Poster */
+.movie-image {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+/* Info Section */
+.movie-info {
+  padding: 10px 12px;
+  color: white;
+}
+
+/* Title */
+.movie-title {
+  font-weight: bold;
+  font-size: 1.1rem;
+  margin-bottom: 6px;
+  text-align: center;
+}
+
+/* Details row (year + rating) */
+.movie-details {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.95rem;
+  color: #b0b0b0;
+}
+
+.movie-year {
+  font-weight: 500;
+}
+
+.movie-rating {
+  color: #f5c518; /* IMDb gold star color */
+  font-weight: bold;
+}
+
+.add-btn {
+  margin-top: 8px;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 8px;
+  background-color: #ff4757;
+  color: white;
+  cursor: pointer;
+}
+.add-btn:hover {
+  background-color: #e84118;
+}
+.add-btn:active {
+  background-color: #f5c518;
+}

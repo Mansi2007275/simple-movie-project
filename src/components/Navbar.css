@@ -1,0 +1,126 @@
+.navbar {
+  height: 25%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1a1d29;
+  padding: 10px 20px;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 1.8rem;
+}
+
+.nav-links a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: white;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+  color: pink;
+}
+
+/* .signin-btn {
+  background-color: #e74c3c;
+  border: none;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+} */
+
+.auth-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.signin-btn {
+  background-color: #007bff;
+  border: none;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.signin-btn:hover {
+  background-color: #0062cc;
+}
+
+/* Sign In Modal */
+.signin-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.signin-modal {
+  background: #1f2330;
+  padding: 25px 30px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 400px;
+  color: white;
+}
+
+.signin-modal h2 {
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.input-group {
+  margin-bottom: 12px;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.input-group label {
+  margin-bottom: 5px;
+  font-size: 0.9rem;
+}
+
+.input-group input {
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  background: #2a2e3f;
+  color: white;
+}
+
+.submit-btn {
+  background-color: #2ecc71;
+  border: none;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-right: 8px;
+}
+
+.close-btn {
+  background-color: #e74c3c;
+  border: none;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.link-btn {
+  color: #2ecc71;
+}
+.link-btn:hover {
+  color: white;
+}
