@@ -1,11 +1,3 @@
-// export default function Watchlist() {
-//   return (
-//     <div style={{ textAlign: "center", padding: "50px" }}>
-//       <h1>Watchlist</h1>
-//       <p>Your saved movies will appear here.</p>
-//     </div>
-//   );
-// }
 
 import { useWatchlist } from "../Context/WatchlistContext";
 
@@ -14,7 +6,7 @@ export default function Watchlist() {
 
   return (
     <div style={{ textAlign: "center", padding: "50px" }}>
-      <h1>🎥 Watchlist</h1>
+      <h1> Watchlist</h1>
 
       {watchlist.length === 0 ? (
         <p>Your saved movies will appear here.</p>
