@@ -1,21 +1,4 @@
-// import { Link } from "react-router-dom";
-// import "./Navbar.css";
 
-// export default function Navbar() {
-//   return (
-//     <nav className="navbar">
-//       <div className="logo">Cosmic Catalog</div>
-//       <div className="nav-links">
-//         <Link to="/">Home</Link>
-//         <Link to="/watchlist">Watchlist</Link>
-//       </div>
-//       <button className="signin-btn">Sign In</button>
-//       <button className="signin-btn">Log in</button>
-//     </nav>
-//   );
-// }
-
-//
 
 import { Link } from "react-router-dom";
 import { useState } from "react";
